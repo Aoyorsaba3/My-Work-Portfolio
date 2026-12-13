@@ -1,1 +1,1 @@
-My Work Portfolio, this is an overview of my website
+My Work Portfolio, This is an overview of my website.
